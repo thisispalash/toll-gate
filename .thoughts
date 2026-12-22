@@ -1,0 +1,16 @@
+cli util only
+  added as middleware / reverse proxy
+
+detect all endpoints
+  openapi spec
+  framework support
+
+x402 list with config table
+  alt, local webserver
+
+variants
+  simple (ie, constant pricing)
+  bonding curve
+  nft access
+
+rewards plugin
